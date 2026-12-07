@@ -50,3 +50,14 @@ The dashboard speaks the OctoPrint API, so OrcaSlicer or any other OctoPrint cli
 ## RELEASE STATUS
 - BETA VERSION. Must be manually installed via usb drive. Manual install requires USB hub, thumb drive, usb keyboard.
 - First stable release will use the J1 applications firmware update button found in the settings menu. Future versions can be installed from the touch screen via usb, manually from the OctoServer web console, or by one button press to automatically pull the latest version from github.
+
+## KNOWN BUGS
+- Memory leak that can cause an app crash
+- Runaway process that causes CPU use to grow until app crash
+
+## FUTURE FEATURES
+- Modified version of Marlin to enable optional full OctoPrint control from external device
+- Option to flash Klipper to the mainboard, option to flash back to Marlin
+- Option to use the normal screen application to control Klipper 
+- USB accelerometer control
+- Android app sideloading
