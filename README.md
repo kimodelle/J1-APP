@@ -47,9 +47,15 @@ The dashboard speaks the OctoPrint API, so OrcaSlicer or any other OctoPrint cli
 - Direct upgrade from the last official release shipped 1.10.0
 - The web dashboard is opt-in and reachable only on the local network.
 
+## Why Use This Instead Of Klipper
+- No need to disassemble the machine to enable. flashing Klipper requires disassembly.
+- Some touchscreen Android boards do not have the button that enables flashing so they require soldering and jumping pins to install Klipper. 1 of my 2 android screens does not have the button.
+- No need to mess with Klipper macros
+- Faster to setup
+
 ## RELEASE STATUS
 - BETA VERSION. Must be manually installed via usb drive. Manual install requires USB hub, thumb drive, usb keyboard.
-- First stable release will use the J1 applications firmware update button found in the settings menu. Future versions can be installed from the touch screen via usb, manually from the OctoServer web console, or by one button press to automatically pull the latest version from github.
+- First stable release will use the J1 applications firmware update button found in the settings menu. Future versions can be installed from the touch screen via usb, manually from the OctoServer web console, or by one button press to pull the latest version from github and initiate upgrade.
 
 ## KNOWN BUGS
 - Memory leak that can cause an app crash
@@ -58,6 +64,6 @@ The dashboard speaks the OctoPrint API, so OrcaSlicer or any other OctoPrint cli
 ## FUTURE FEATURES
 - Modified version of Marlin to enable optional full OctoPrint control from external device
 - Option to flash Klipper to the mainboard, option to flash back to Marlin
-- Option to use the normal screen application to control Klipper 
+- Potentially include an ption to use the normal screen application to control Klipper
 - USB accelerometer control
 - Android app sideloading
