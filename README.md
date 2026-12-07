@@ -12,16 +12,17 @@ Served by the printer itself at `https://<printer-ip>:8443/`. No cloud account, 
 
 - CAMERA, CONTROL, FILES, STATUS, DEVICE and TEMPERATURE sections on one page
 - Live print state, temperatures, progress and remaining time
-- File list with upload, start and delete actions
-- Device panel with system information, per-process memory usage and CPU governor
+- File list with upload, start and delete actions. USB storage view and file copy
+- System panel with system information, per-process memory usage and CPU governor information
 - Built-in debug console for the printer API
 - App update **and downgrade** from the browser
 - VNC configuration, filament-paused banner and a guided part-cooling cycle
 - Localized UI: English, German, Japanese, Chinese
+- USB webcam server and settings control panel
 
 ## Camera and remote screen
 
-- UVC camera stream embedded in the dashboard
+- UVC camera stream embedded in the dashboard (preferred webcam is Logitech C505)
 - Remote screen over VNC, so the printer's touchscreen can be mirrored and driven from a browser
 
 ## OctoPrint / OrcaSlicer
@@ -32,10 +33,20 @@ The dashboard speaks the OctoPrint API, so OrcaSlicer or any other OctoPrint cli
 
 - Part-cooling sequence with a dedicated controller
 - Filament-runout and pause banner that stays visible across page reloads
-- G-code fixer for jobs the stock app refuses
+- Integrated the gcode fixed from SM UPLOAD https://github.com/macdylan/sm2uploader/releases)
+- Integrated vnc server from ANDROIDVNC-NG https://github.com/bk138/droidVNC-NG
+- Integrated web browser vnc viewer from NO VNC https://github.com/novnc/noVNC
+- Automatic rollback to previous version upon update failure
+- System monitor function and debug console
+- Bug fixes
+- Stability fixes
 
 ## Compatibility
 
 - Snapmaker J1 and J1s
-- Screen app 1.14.x — the last official release shipped 1.10.0
-- The web dashboard is opt-in and reachable only on the local network, over HTTPS with a self-signed certificate
+- Direct upgrade from the last official release shipped 1.10.0
+- The web dashboard is opt-in and reachable only on the local network.
+
+## RELEASE STATUS
+- BETA VERSION. Must be manually installed via usb drive. Manual install requires USB hub, thumb drive, usb keyboard.
+- First stable release will use the J1 applications firmware update button found in the settings menu. Future versions can be installed from the touch screen via usb, manually from the OctoServer web console, or by one button press to automatically pull the latest version from github.
