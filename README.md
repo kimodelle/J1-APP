@@ -1,6 +1,6 @@
 # OctoServer — Snapmaker J1 / J1s screen app
 
-A modified build of the Snapmaker J1 screen application with a built-in, browser-based control surface. It is based on the 1.14.x app line; the comparison below is against **1.10.0**, the app that shipped with the last official firmware (`J1_V2.8.0_20251217.bin`).
+A modified build of the Snapmaker J1 screen application with a built-in, browser-based control surface. It is based on **1.10.0**, the app that shipped with the last official firmware (`J1_V2.8.0_20251217.bin`).
 
 ![Teaser image of the web interface](docs/teaser-web-interface.png)
 
