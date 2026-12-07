@@ -67,3 +67,8 @@ The dashboard speaks the OctoPrint API, so OrcaSlicer or any other OctoPrint cli
 - Potentially include an ption to use the normal screen application to control Klipper
 - USB accelerometer control
 - Android app sideloading
+- If I receive donation units I will port this to work on the Artisan and other Snapmaker models.
+- Chamber heater control integration
+- Control of the Snapmaker Air Cleaner unit in the J1 (if I receive a donation unit for testing)
+- Laser toolhead function on the J1 (if I recieve a donation unit for testing)
+- Snapmaker accessory hub function on the J1 (if I receive a donation unit for testing)
